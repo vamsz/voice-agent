@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Agent</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <h1>🎙️ Real-Time Voice Agent</h1>
+
+        <div class="controls">
+            <button id="startBtn">🎤 Start Mic</button>
+            <button id="stopBtn" disabled>⏹️ Stop Mic</button>
+        </div>
+
+        <div class="status-panel">
+            <p>Status: <span id="status">Disconnected</span></p>
+        </div>
+
+        <div class="transcript-panel">
+            <h3>📝 Live Transcript</h3>
+            <div id="transcript" class="log-box"></div>
+        </div>
+
+        <div class="action-panel">
+            <h3>⚡ Action Preview</h3>
+            <pre id="actionPreview">Waiting for voice input...</pre>
+            <div class="button-group">
+                <button id="confirmBtn" disabled>✅ Confirm Action</button>
+                <button id="rejectBtn" disabled>❌ Reject</button>
+            </div>
+        </div>
+
+        <div class="logs-panel">
+            <h3>📊 System Logs</h3>
+            <div id="logs" class="log-box"></div>
+        </div>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+
+</html>

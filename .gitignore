@@ -1,0 +1,33 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+server.log
+server2.log
+
+# Models (downloaded at runtime)
+*.onnx
+
+# Debug files
+debug.py
+run.py
+run_server.bat
+
+# OS
+.DS_Store
+Thumbs.db
